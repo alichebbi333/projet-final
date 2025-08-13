@@ -1,0 +1,60 @@
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.deps.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\refint\Domain.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\ref\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\ref\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.deps.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\refint\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Domain\obj\Debug\net8.0\ref\Domain.dll

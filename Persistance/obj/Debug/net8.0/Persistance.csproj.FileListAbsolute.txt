@@ -1,0 +1,95 @@
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.deps.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.runtimeconfig.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.AssemblyReference.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.GeneratedMSBuildEditorConfig.editorconfig
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfoInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfo.cs
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.CoreCompileInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persista.3F568332.Up2Date
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\refint\Persistance.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.genruntimeconfig.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\Persistance\obj\Debug\net8.0\ref\Persistance.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.deps.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.runtimeconfig.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfo.cs
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persista.3F568332.Up2Date
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\refint\Persistance.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.genruntimeconfig.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\ref\Persistance.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.deps.json
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.runtimeconfig.json
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.AssemblyReference.cache
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfoInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfo.cs
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.CoreCompileInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persista.3F568332.Up2Date
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\refint\Persistance.dll
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.pdb
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.genruntimeconfig.cache
+D:\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\ref\Persistance.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.deps.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.runtimeconfig.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persista.3F568332.Up2Date
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\refint\Persistance.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.genruntimeconfig.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\ref\Persistance.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.deps.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.runtimeconfig.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persista.3F568332.Up2Date
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\refint\Persistance.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\Persistance.genruntimeconfig.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\Persistance\obj\Debug\net8.0\ref\Persistance.dll

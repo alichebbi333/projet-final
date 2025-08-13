@@ -2,9 +2,11 @@
   "ExpandedNodes": [
     "",
     "\\API",
+    "\\API\\Extension",
     "\\Application",
-    "\\Application\\Interfaces"
+    "\\Application\\Interfaces",
+    "\\Persistance",
+    "\\Persistance\\Repositories"
   ],
-  "SelectedNode": "\\Application\\Interfaces\\ITrackingContext.cs",
   "PreviewInSolutionExplorer": false
 }

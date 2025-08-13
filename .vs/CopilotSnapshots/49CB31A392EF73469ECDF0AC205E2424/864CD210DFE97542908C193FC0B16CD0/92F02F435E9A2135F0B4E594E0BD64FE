@@ -1,0 +1,18 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": {
+    "DefaultConnection": "Hostname=localhost;Port=3600;Database=smartphone;Username=postgres;Password=alichebbi"
+  },
+  "DataConnection": {
+    "Database": "smartphone",
+    "Hostname": "localhost",
+    "Password": "alichebbi",
+    "Username": "postgres"
+  }
+}

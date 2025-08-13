@@ -1,0 +1,737 @@
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\appsettings.Development.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\appsettings.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.staticwebassets.endpoints.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.exe
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.deps.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.runtimeconfig.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\API.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\AutoMapper.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Confluent.Kafka.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\FluentValidation.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Humanizer.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\MediatR.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Contracts.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.Bulk.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Polly.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Polly.Core.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\RabbitMQ.Client.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.CodeDom.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-arm64\native\librdkafka.so
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\alpine-librdkafka.so
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos6-librdkafka.so
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos7-librdkafka.so
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\librdkafka.so
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-arm64\native\librdkafka.dylib
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-x64\native\librdkafka.dylib
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcurl.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafka.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafkacpp.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libssl-3-x64.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\msvcp140.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\vcruntime140.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zstd.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcrypto-3.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcurl.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafka.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafkacpp.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libssl-3.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\msvcp140.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\vcruntime140.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zstd.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Application.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Domain.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Persistance.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Persistance.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Application.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\bin\Debug\net8.0\Domain.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.AssemblyReference.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.GeneratedMSBuildEditorConfig.editorconfig
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfoInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfo.cs
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.CoreCompileInputs.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cs
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\scopedcss\bundle\API.styles.css
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.development.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.Up2Date
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\refint\API.dll
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.pdb
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\API.genruntimeconfig.cache
+E:\Addinn\Dossier Addinn\Dossier de Stage\Clean Architecteur 1\Clean Architecteur\API\obj\Debug\net8.0\ref\API.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.staticwebassets.endpoints.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.exe
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.deps.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.runtimeconfig.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Confluent.Kafka.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Contracts.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.Bulk.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.Core.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-arm64\native\librdkafka.so
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\alpine-librdkafka.so
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos6-librdkafka.so
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos7-librdkafka.so
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\librdkafka.so
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-arm64\native\librdkafka.dylib
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-x64\native\librdkafka.dylib
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcurl.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafka.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libssl-3-x64.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\msvcp140.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\vcruntime140.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zstd.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcrypto-3.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcurl.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafka.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libssl-3.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\msvcp140.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\vcruntime140.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zstd.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfo.cs
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\scopedcss\bundle\API.styles.css
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.Up2Date
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\refint\API.dll
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.genruntimeconfig.cache
+C:\Users\AliChebbi\Downloads\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\ref\API.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.json
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.staticwebassets.endpoints.json
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.Development.json
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.exe
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.deps.json
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.runtimeconfig.json
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.pdb
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\AutoMapper.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Confluent.Kafka.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\FluentValidation.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Humanizer.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Contracts.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.Bulk.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.Core.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\RabbitMQ.Client.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.CodeDom.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-arm64\native\librdkafka.so
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\alpine-librdkafka.so
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos6-librdkafka.so
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos7-librdkafka.so
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\librdkafka.so
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-arm64\native\librdkafka.dylib
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-x64\native\librdkafka.dylib
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcurl.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafka.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafkacpp.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libssl-3-x64.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\msvcp140.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\vcruntime140.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zstd.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcrypto-3.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcurl.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafka.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafkacpp.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libssl-3.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\msvcp140.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\vcruntime140.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zstd.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.pdb
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.pdb
+D:\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.pdb
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.AssemblyReference.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfoInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfo.cs
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.CoreCompileInputs.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cs
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\scopedcss\bundle\API.styles.css
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.development.json
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.Up2Date
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\refint\API.dll
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.pdb
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.genruntimeconfig.cache
+D:\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\ref\API.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.staticwebassets.endpoints.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.exe
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.deps.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.runtimeconfig.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Confluent.Kafka.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Contracts.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.Bulk.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.Core.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-arm64\native\librdkafka.so
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\alpine-librdkafka.so
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos6-librdkafka.so
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos7-librdkafka.so
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\librdkafka.so
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-arm64\native\librdkafka.dylib
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-x64\native\librdkafka.dylib
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcurl.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafka.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libssl-3-x64.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\msvcp140.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\vcruntime140.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zstd.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcrypto-3.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcurl.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafka.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libssl-3.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\msvcp140.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\vcruntime140.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zstd.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\scopedcss\bundle\API.styles.css
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.Up2Date
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\refint\API.dll
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.genruntimeconfig.cache
+C:\Users\AliChebbi\Desktop\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\ref\API.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.staticwebassets.endpoints.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\appsettings.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.exe
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.deps.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.runtimeconfig.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\AutoMapper.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Confluent.Kafka.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\FluentValidation.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Humanizer.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Contracts.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\MediatR.Extensions.Microsoft.DependencyInjection.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Mono.TextTemplating.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.Bulk.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Npgsql.EntityFrameworkCore.PostgreSQL.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Polly.Core.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\RabbitMQ.Client.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.CodeDom.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Convention.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Hosting.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.Runtime.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\System.Composition.TypedParts.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-arm64\native\librdkafka.so
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\alpine-librdkafka.so
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos6-librdkafka.so
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\centos7-librdkafka.so
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\linux-x64\native\librdkafka.so
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-arm64\native\librdkafka.dylib
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\osx-x64\native\librdkafka.dylib
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcrypto-3-x64.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libcurl.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafka.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\libssl-3-x64.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\msvcp140.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\vcruntime140.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zlib1.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x64\native\zstd.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcrypto-3.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libcurl.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafka.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\librdkafkacpp.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\libssl-3.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\msvcp140.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\vcruntime140.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zlib1.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\runtimes\win-x86\native\zstd.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Persistance.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Application.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\bin\Debug\net8.0\Domain.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.AssemblyReference.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfoInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.AssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.CoreCompileInputs.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\scopedcss\bundle\API.styles.css
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.csproj.Up2Date
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\refint\API.dll
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.pdb
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\API.genruntimeconfig.cache
+C:\Users\AliChebbi\Desktop\Projet final\Clean Architecteur 3\Clean Architecteur\API\obj\Debug\net8.0\ref\API.dll
